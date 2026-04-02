@@ -1,0 +1,18 @@
+[package]
+name = "guessing_game"
+version = "0.1.0"
+edition = "2024"
+description = "一个最简单的 Windows 猜数字小游戏"
+
+[dependencies]
+eframe = "0.34"
+rand = "0.9"
+
+[build-dependencies]
+winres = "0.1"
+
+[package.metadata.bundle]
+name = "Guessing Game"
+identifier = "com.example.guessing-game"
+short_description = "一个带窗口界面的猜数字小游戏"
+long_description = "安装后启动即可打开窗口，通过输入数字来完成猜数字游戏。"
