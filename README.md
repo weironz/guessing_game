@@ -79,15 +79,6 @@ guessing_game/
 如果你已经有远程仓库地址，可以在项目根目录执行：
 
 ```bash
-git remote add origin <你的仓库地址>
-git add .
-git commit -m "Initial commit"
-git push -u origin master
-```
-
-如果远程仓库默认分支想用 `main`，也可以改成：
-
-```bash
 git branch -M main
 git remote add origin <你的仓库地址>
 git add .
